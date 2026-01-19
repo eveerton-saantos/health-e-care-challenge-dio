@@ -1,0 +1,376 @@
+<!-- Link instruções do Desafio da DIO -->
+<!-- https://github.com/digitalinnovationone/trilha-html-modulo-2 -->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio DIO 2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="base.css">
+</head>
+
+<body>
+    <header class="header">
+        <div title="Logo do site" class="logo">Health&Care</div>
+        <ul summary="Lista de ações no Header da página" class="header-ul flex align">
+            <li title="Início"><a href="#">Home</a></li>
+            <li title="Serviços"><a href="#">Serviços</a></li>
+            <li title="Contate-nos"><a href="#">Contate-nos</a></li>
+            <li title="Sobre nós"><a href="#">Sobre nós</a></li>
+        </ul>
+        <a href="#" class="header-agendar btn-action">Agende Agora!</a>
+    </header>
+
+    <main class="content">
+        <section class="presentation">
+            <div class="div-presentation">
+                <h1 class="presentation-title">HealthHub: Sua Fonte de Informações Médicas Confiáveis</h1>
+                <p class="presentation-subtitle subtitle-main">Bem-vindo(a) ao HealthHub, sua fonte online confiável de
+                    informações médicas completas e precisas. Nossa missão é capacitar as pessoas com o conhecimento
+                    necessário para que tomem decisões informadas sobre sua saúde.</p>
+                <div class="div-nav-presentation">
+                    <nav class="nav-presentation">
+                        <a href="#" class="btn-action btn-presentation">Começar</a>
+                    </nav>
+                </div>
+                <img src="../desafio-2-html-DIO/img/presentation.png" alt="HealthHub" class="presentation-img">
+            </div>
+        </section>
+
+        <section class="our-services">
+            <div class="div-our-services flex">
+                <h2 class="title-services">Nossos Serviços Hospitalares em Destaque</h2>
+                <p class="subtitle-main">Nosso compromisso com a excelência e <br> o atendimento centrado no paciente
+                    nos diferencia <br> como um provedor de serviços de saúde líder.</p>
+            </div>
+            <div class="card-services flex">
+                <div class="card-our-services">
+                    <div class="card-services-header flex">
+                        <img src="./assets/Obstetrics.svg" alt="">
+                        <h3>Obstetrícia</h5>
+                    </div>
+                    <p class="subtitle-services">Desde a gravidez até o parto, nossos obstetras experientes oferecem
+                        atendimento personalizado para você e seu bebê.</p>
+                    <a href="#" class="btn-services btn-action">Leia mais</a>
+                </div>
+                <div class="card-our-services">
+                    <div class="card-services-header flex">
+                        <img src="./assets/Psychiatrist.svg" alt="">
+                        <h3>Psicólogo</h5>
+                    </div>
+                    <p class="subtitle-services">Nossos psicólogos, que demonstram compaixão, ajudam você a lidar com os
+                        desafios da saúde mental por meio de aconselhamento e tratamento.</p>
+                    <a href="#" class="btn-action">Leia mais</a>
+                </div>
+                <div class="card-our-services">
+                    <div class="card-services-header flex">
+                        <img src="./assets/Neurologist.svg" alt="">
+                        <h3>Neurologísta</h5>
+                    </div>
+                    <p class="subtitle-services">Nossos neurologistas qualificados diagnosticam e tratam diversas
+                        doenças neurológicas, garantindo o seu bem-estar.</p>
+                    <a href="#" class="btn-action">Leia mais</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-card-choose padding-10-10">
+            <div class="card-choose">
+                <h2>Porque nos escolher</h2>
+                <p class="subtitles">Entendemos que sua saúde e bem-estar são de suma importância. Aqui estão razões
+                    convincentes
+                    para você nos escolher para suas necessidades de saúde:</p>
+                <div class="gap flex colunm">
+                    <div class="card-why-choose">
+                        <div class="flex gap">
+                            <img src="./assets/Rocket.svg">
+                            <h3>Conhecimento especializado que faz a diferença</h3>
+                        </div>
+                        <p>Nossa equipe de profissionais médicos qualificados e experientes dedica-se a fornecer
+                            atendimento de excelência em diversas especialidades.</p>
+                    </div>
+                    <div class="card-why-choose">
+                        <div class="flex gap">
+                            <img src="./assets/Heart.svg">
+                            <h3>Abordagem centrada no paciente</h3>
+                        </div>
+                        <p>Nossos profissionais médicos dedicam tempo para ouvir, compreender e colaborar com você no
+                            desenvolvimento de planos de tratamento que priorizem o seu bem-estar.</p>
+                    </div>
+                    <div class="card-why-choose">
+                        <div class="flex gap">
+                            <img src="./assets/Community.svg">
+                            <h3>Confiança da comunidade</h3>
+                        </div>
+                        <p>Temos orgulho de sermos um provedor de saúde confiável em nossa comunidade. Nosso histórico
+                            de tratamentos bem-sucedidos e pacientes satisfeitos atesta nosso compromisso.</p>
+                    </div>
+                </div>
+            </div>
+            <img src="./img/why-choose-us.png" class="choose-img imagem-container img">
+        </section>
+
+        <section class="section-features-and-services padding-10-10">
+            <div class="div-features-and-services flex">
+                <h2 class="fas-title">Nossos Serviços Hospitalares em Destaque</h2>
+                <p class="subtitles fas-subtitle">Nosso compromisso com a excelência e o atendimento centrado no
+                    paciente nos
+                    diferencia como um provedor líder de serviços de saúde.</p>
+            </div>
+            <div class="card-padding flex gap">
+                <div class="card-fas">
+                    <div class="flex gap">
+                        <img src="./assets/Dermatology.svg">
+                        <h3>Dermatologia</h3>
+                    </div>
+                    <p>Experimente cuidados dermatológicos de alta qualidade com nossos dermatologistas. Da acne ao
+                        câncer de pele, estamos aqui para cuidar da sua pele.</p>
+                    <div class="div-fas-link">
+                        <a href="#" class="btn-action ">Ler mais</a>
+                    </div>
+                </div>
+                <div class="card-fas">
+                    <div class="flex gap">
+                        <img src="./assets/Cardiology.svg">
+                        <h3>Cardiologia</h3>
+                    </div>
+                    <p>Nossa equipe de cardiologia oferece tratamentos avançados e cuidados cardíacos, garantindo seu
+                        bem-estar cardiovascular.</p>
+                    <div class="div-fas-link">
+                        <a href="#" class="btn-action ">Ler mais</a>
+                    </div>
+                </div>
+                <div class="card-fas">
+                    <div class="flex gap">
+                        <img src="./assets/Orthopedics.svg">
+                        <h3>Ortopedia</h3>
+                    </div>
+                    <p>Seja dor nas articulações ou fraturas, nossos especialistas em ortopedia oferecem tratamentos
+                        personalizados para o seu sistema musculoesquelético.</p>
+                    <div class="div-fas-link">
+                        <a href="#" class="btn-action ">Ler mais</a>
+                    </div>
+                </div>
+            </div>
+            <div class="link-fas-center flex">
+                <a href="#" class="btn-action">Ver Mais Serviços</a>
+            </div>
+        </section>
+        <section class="section-why-people-like-us padding-10-10">
+            <div class="div-wplu flex">
+                <h2 class="wplu-title">Porque as pessoas gostam de nós?</h2>
+                <p class="subtitles wplu-subtitle">O que nossos clientes tem a dizer sobre nós</p>
+            </div>
+            <div class="gap flex">
+                <div class="card-wplu">
+                    <div class="flex gap">
+                        <img src="./img/Robert.svg" class="img-wplu">
+                        <div class="div-names-city-wplu flex">
+                            <p class="div-wplu-p">Robert DellVale</p>
+                            <p class="div-wplu-p paraghap-gray">Curitiba - PR</p>
+                        </div>
+                    </div>
+                    <p class="paraghap-gray">Recebi atendimento médico de primeira qualidade nesta clínica. Os médicos e
+                        a equipe não só
+                        demonstraram grande conhecimento, como também foram muito atenciosos com as minhas necessidades.
+                        A abordagem personalizada que me deram fez toda a diferença durante a minha recuperação.</p>
+                </div>
+                <div class="card-wplu card-border-lines">
+                    <div class="flex gap">
+                        <img src="./img/Alice.svg" class="img-wplu">
+                        <div class="div-names-city-wplu flex">
+                            <p class="div-wplu-p">Alice Camargo</p>
+                            <p class="div-wplu-p paraghap-gray">Araucária - PR</p>
+                        </div>
+                    </div>
+                    <p class="paraghap-gray">Sou grata à equipe desta clínica pelo profissionalismo e conhecimento
+                        técnico. Do diagnóstico ao tratamento, eles me guiaram em cada etapa do processo. Sinto-me
+                        segura e bem cuidada sob a supervisão deles.</p>
+                </div>
+                <div class="card-wplu">
+                    <div class="flex gap">
+                        <img src="./img/Shawn.svg" class="img-wplu">
+                        <div class="div-names-city-wplu flex">
+                            <p class="div-wplu-p">Shawn Carneiro</p>
+                            <p class="div-wplu-p paraghap-gray">São José dos Pinhais - PR</p>
+                        </div>
+                    </div>
+                    <p class="paraghap-gray">Como paciente de longa data desta clínica, posso atestar seu compromisso
+                        com o bem-estar. Os médicos não apenas tratam das minhas preocupações médicas, mas também
+                        dedicam tempo para me orientar sobre cuidados preventivos. A Health&Care é minha parceira de
+                        confiança na área da saúde.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-articles padding-10-10">
+            <h2 class="articles-title">Nossos Artigos Recentes</h2>
+            <p class="subtitles articles-subtitle">Visite nosso blog!</p>
+            <div class="flex gap">
+                <div class="card-articles-blog">
+                    <a href="#">
+                        <img src="./img/walking.svg" class="img-articles">
+                        <div class="card-info-articles flex">
+                            <div class="flex gap">
+                                <img src="./assets/calendar-06.svg">
+                                <p>12 Jan</p>
+                            </div>
+                            <div class="border-info-articles flex gap">
+                                <img src="./assets/message-chat-01.svg">
+                                <p>51 Comentários</p>
+                            </div>
+                            <div class="flex gap">
+                                <img src="./assets//eye-open.svg">
+                                <p>14.2k Views</p>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="link-title-articles">Menos de 5.000 passos por dia são suficientes para melhorar
+                                a
+                                saúde,
+                                segundo estudo.</h4>
+                            <p class="link-subtitle-articles">Há muito se diz que 10.000 passos por dia é o número
+                                mágico
+                                necessário para se manter em forma e saud...</p>
+                        </div>
+                        <div class="card-footer-name-pic flex gap">
+                            <img src="./img/No-Profile.svg" class="picture-autor-articles">
+                            <p class="name-autor-articles">Everton Santos</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="card-articles-blog">
+                    <a href="#">
+                        <img src="./img/solo-mon.svg" class="img-articles">
+                        <div class="card-info-articles flex">
+                            <div class="flex gap">
+                                <img src="./assets/calendar-06.svg">
+                                <p>9 Jan</p>
+                            </div>
+                            <div class="border-info-articles flex gap">
+                                <img src="./assets/message-chat-01.svg">
+                                <p>92 Comentários</p>
+                            </div>
+                            <div class="flex gap">
+                                <img src="./assets//eye-open.svg">
+                                <p>9.5k Views</p>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="link-title-articles">Por que está ficando mais fácil ser mãe solteira na China?
+                            </h4>
+                            <p class="link-subtitle-articles">Até o ano passado, na prática, era praticamente impossível
+                                para a maioria das mulheres solteiras na China se tornarem mães.</p>
+                        </div>
+                        <div class="card-footer-name-pic flex gap">
+                            <img src="./img/No-Profile.svg" class="picture-autor-articles">
+                            <p class="name-autor-articles">Everton Santos</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="card-articles-blog">
+                    <a href="#">
+                        <img src="./img/working.svg" class="img-articles">
+                        <div class="card-info-articles flex">
+                            <div class="flex gap">
+                                <img src="./assets/calendar-06.svg">
+                                <p>6 Jan</p>
+                            </div>
+                            <div class="border-info-articles flex gap">
+                                <img src="./assets/message-chat-01.svg">
+                                <p>33 Comentários</p>
+                            </div>
+                            <div class="flex gap">
+                                <img src="./assets//eye-open.svg">
+                                <p>13.8k Views</p>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="link-title-articles">Como tarefas do dia-a-dia estão acabando com sua saúde sem
+                                você perceber?!</h4>
+                            <p class="link-subtitle-articles">O número de casos de stress aumentou muito desde a
+                                pandêmia global causada pelo Covid-19, empresas estão adotando planos e métodos para
+                                ajudar os funcionários a trabalharem com mais qualidade de vida.</p>
+                        </div>
+                        <div class="card-footer-name-pic flex gap">
+                            <img src="./img/No-Profile.svg" class="picture-autor-articles">
+                            <p class="name-autor-articles">Everton Santos</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="padding-10-10">
+            <div class="div-banner-link flex">
+                <div class="div-banner-title flex">
+                    <h2 class="banner-title">Descubra os excelentes serviços de saúde em nosso hospital.</h2>
+                    <div>
+                        <a href="#" class="btn-action">Marque uma consulta</a>
+                    </div>
+                </div>
+                <img src="./img/Dra.svg" class="img-div-banner">
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer flex">
+        <div>
+            <div title="Logo do site" class="footer-logo">Health&Care</div>
+            <p class="color-font-footer">A Sua Fonte de Informações Médicas Confiáveis.</p>
+            <div class="social-midias">
+                <a href="#" class="color-white"><img src="./assets/icons-instagram.svg"></a>
+                <a href="#" class="color-white"><img src="./assets/icons-linkedin.svg"></a>
+                <a href="#" class="color-white"><img src="./assets/icon-tiktok.svg"></a>
+            </div>
+        </div>
+        <div>
+            <h4 class="footer-h4-title">Links Rápidos</h4>
+            <ul class="ul-links-flex gap">
+                <a class="footer-fast-links" href="#">Home</a>
+                <a class="footer-fast-links" href="#">Serviços</a>
+                <a class="footer-fast-links" href="#">Contate-nos</a>
+                <a class="footer-fast-links" href="#">Sobre Nós</a>
+            </ul>
+        </div>
+        <div>
+            <h4 class="footer-h4-title">Recursos</h4>
+            <ul class="ul-links-flex gap">
+                <a href="#" class="footer-fast-links">FAQs Médicos</a>
+                <a href="#" class="footer-fast-links">Educação do Paciente</a>
+                <a href="#" class="footer-fast-links">Dicas para sua Sáude</a>
+                <a href="#" class="footer-fast-links">Infomrações sobre Planos</a>
+            </ul>
+        </div>
+        <div>
+            <h4 class="footer-h4-title">Contate-nos</h4>
+
+            <div class="div-contacts-gap">
+                <p class="footer-info-p footer-contact-info">Ligue para nós</p>
+                <p class="footer-info-p">(41) 99999-9999</p>
+            </div>
+            <div class="div-contacts-gap">
+                <p class="footer-info-p footer-h4-title footer-contact-info">Envie um E-mail para nós</p>
+                <p class="footer-info-p">info@healthcaresite.com.br</p>
+            </div>
+            <div class="div-contacts-gap">
+                <p class="footer-info-p footer-h4-title footer-contact-info">Nos faça uma visita</p>
+                <p class="footer-info-p">Av. Paraná, 1234 - Curitiba</p>
+            </div>
+        </div>
+    </footer>
+    <p class="p-copy">&copy; 2026 Desenvolvido por <b>&nbsp;Everton Santos.</b> &nbsp;Todos os direitos reservados.</p>
+    <script src="./app.js"></script>
+</body>
+
+</html>

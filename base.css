@@ -1,0 +1,435 @@
+/* VARIAVEIS */
+:root {
+    --fundo-claro-section: #f0f2f7;
+    --branco: #ffffff;
+    --cinza-claro: #e9e9e9;
+    --cinza-escuro: #7a7a7a;
+    --preto: #000000;
+    --ciano: #24ceb1;
+    --azul-escuro: #100d2b;
+    --transparente: rgba(0, 0, 0, 0);
+    --fonte: "Poppins", sans-serif;;
+}
+/* CONFIGURAÇÕES GERAIS */
+* {
+    font-family: var(--fonte);
+}
+
+html, body {
+    margin: auto;
+}
+
+a {
+    color: var(--preto);
+    text-decoration: none;
+} 
+
+li {
+    list-style-type: none;
+    margin: 0 3em;
+}
+
+h1 {
+    font-size: 4.5em;
+    font-weight: 700;
+    margin: 0;
+}
+
+h2 {
+    font-size: 3.5em;
+    font-weight: 700;
+}
+
+h3 {
+    font-size: 1.5em;
+}
+
+p {
+    font-size: 1em;
+}
+
+body {
+    background-color: var(--branco);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+section {
+    padding: 0;
+    margin: 0;
+}
+
+/* REUTILIZAVEIS*/
+
+.flex {
+    display: flex;
+}
+
+.gap {
+    gap:20px;
+}
+
+.colunm {
+    flex-direction: column;
+}
+
+.color-white {
+    color: var(--branco);
+}
+
+.padding-10-10 {
+    padding: 10em 10em;
+}
+
+.paraghap-gray {
+    color: var(--cinza-escuro);
+}
+
+.btn-action {
+    border: 2px solid var(--ciano);
+    background-color: var(--branco);
+    color: var(--ciano);
+    font-weight: 500;
+    padding: 0.75em 2em;
+    border-radius: 0.5em;
+}
+
+.btn-action:hover {
+    background-color: var(--ciano);
+    color: var(--branco);
+}
+
+.subtitles {
+    font-size: 1.5em;
+    color: var(--cinza-escuro);
+}
+
+/* ----------- MAIN -------------------------*/
+.main {
+    display: flex;
+    flex-flow: column;
+    width: 98%;
+    height: 30em;
+}
+
+/* ----------- CABEÇALHO ----------------- */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    background-color: var(--transparente);
+    min-height: 6em;
+    align-items: center;
+    justify-content: space-around;
+    transition: background-color 0.3s ease-in-out;
+    z-index: 1000;
+}
+
+.header.scrolled {
+    transition: 0.5s;
+    background-color: var(--branco);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* --------------- APRESENTAÇÃO ----------------*/
+.presentation {
+    display: flex;
+    align-items: center;
+    position: relative;
+    height: 1200px;
+}
+
+.presentation-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.div-presentation {
+    padding: 0 10em;
+    width: 40%;
+}
+
+.div-nav-presentation {
+    display: flex;
+    margin-top: 4em;
+}
+
+.subtitle-main {
+    color: var(--cinza-escuro);
+    font-size: 1.3em;
+}
+
+/* ------------- NOSSOS SERVIÇOS -----------------*/
+.our-services {
+    padding: 5em 0;
+}
+
+.title-services {
+    margin: 10px;
+}
+
+.card-our-services {
+    width: 32%;
+    padding: 2em 10em;
+}
+
+.div-our-services {
+    padding: 1.5em 10em;
+    justify-content: space-between
+}
+
+.subtitle-services {
+    margin-bottom: 30px;
+}
+
+.card-services-header {
+    gap: 20px;
+}
+
+/* PORQUE NOS ESCOLHER ? */
+.section-card-choose {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    width: 87%;
+    height: 900px;
+    background-color: var(--fundo-claro-section);
+}
+
+.choose-img {
+    width: 40%;
+    height: auto;
+    top: 0;
+    left: 0;
+}
+
+.card-choose {
+    width: 40%;
+}
+
+.card-why-choose {
+    background-color: var(--branco);
+    border-radius: 1em;
+    padding: 1em 2em;
+}
+
+/*----------------- SERVIÇÕS DO HOSPITAL --------------------- */
+.section-features-and-services {
+    background-color: var(--ciano);
+}
+
+.div-features-and-services {
+    justify-content: space-between;
+}
+
+.card-padding {
+    margin: 2em 0;
+}
+
+.fas-title {
+    margin: 10px 0;
+}
+
+.fas-subtitle {
+    width: 30%;
+}
+
+.card-fas {
+    background-color: var(--branco);
+    padding: 1em 2em;
+    border-radius: 1em;
+    width: 33%;
+    margin: 1em 0 1em 0;
+}
+
+.div-fas-link {
+    margin: 1.75em 0 1.25em 0;
+}
+
+.link-fas-center {
+    justify-content: center;
+}
+
+/* ---------- PORQUE AS PESSOAS GOSTAM DE NÓS? -----------*/
+.div-wplu {
+    justify-content: space-between;
+    margin-bottom: 3em;
+}
+
+.wplu-title {
+    margin: 0;
+}
+
+.div-wplu-p {
+    margin: 0;
+}
+
+.div-names-city-wplu {
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card-wplu {
+    padding: 1em;
+    width: 33%;
+}
+
+.img-wplu {
+    border-radius: 0.5em;
+    width: 18%;
+    height: auto;
+}
+
+.card-border-lines {
+    border-left: 1px solid var(--cinza-claro);
+    border-right: 1px solid var(--cinza-claro);
+}
+
+/* ----------------- ARTIGOS ---------------- */
+.section-articles {
+    background-color: var(--fundo-claro-section);
+}
+
+.link-title-articles {
+    margin: 1em 0 0 0;
+    font-size: 1.2em;
+}
+
+.link-subtitle-articles {
+    font-size: 1em;
+    color: var(--cinza-escuro);
+    margin: 0.5em 0 1 0;
+}
+
+.articles-title {
+    padding: 0;
+    margin: 0;
+}
+
+.card-articles-blog {
+    width: 33%;
+    margin-top: 2em;
+}
+
+.img-articles {
+    width: 100%;
+    height: auto;
+}
+
+.card-info-articles {
+    background-color: var(--branco);
+    padding: 0.25em 0;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 1em;
+}
+
+.border-info-articles {
+    padding: 0 2em 0 2em;
+    border-left: 1px solid var(--cinza-claro);
+    border-right: 1px solid var(--cinza-claro);
+}
+
+.picture-autor-articles {
+    border-radius: 100%;
+}
+
+/*  ------------ BANNER NO RODAPÉ ----------------*/
+
+.div-banner-link{
+    border-radius: 1em;
+    background-color: var(--ciano);
+    padding: 2em 2em 0 2em;
+    margin: 0;
+
+}
+
+.div-banner-title {
+    flex-direction: column;
+    justify-content: center;
+}
+
+.banner-title {
+    color: var(--branco);
+    font-size: 3em;
+}
+
+.img-div-banner {
+    width: 70em;
+}
+
+
+/* ----------------- RODAPÉ ---------------*/
+.footer {
+    background-color: var(--azul-escuro);
+    min-height: 150px;
+    display: flex;
+    justify-content: space-around;
+    margin: 0;
+    padding: 2em 0;
+}
+
+.footer-logo {
+    color: var(--branco);
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+.footer-h4-title {
+    font-size: 1.5em;
+}
+
+.social-midias {
+    display: flex;
+    gap: 20px;
+}
+
+.color-font-footer{
+    color: var(--cinza-claro);
+}
+
+.footer-h4-title,
+.footer-fast-links {
+    color: var(--cinza-claro);
+}
+
+.footer-contact-info {
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+.ul-links-flex {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    color: var(--cinza-claro);
+    flex-direction: column;
+}
+
+.div-contacts-gap {
+    margin: 0.8em 0 0.8em 0;
+}
+
+.footer-info-p {
+    color: var(--cinza-claro);
+    margin: 0;
+    padding: 0;
+}
+
+.p-copy {
+    margin: 0;
+    padding: 1.5em 0em;
+    border-top: 1px solid var(--preto);
+    display: flex;
+    justify-content: center;
+    color: var(--azul-escuro);
+    background-color: var(--ciano);
+}
